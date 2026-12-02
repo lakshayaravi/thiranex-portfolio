@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Me | Lakshaya R - Developer Portfolio</title>
+    <meta name="description" content="Get in touch with Lakshaya R for frontend development opportunities, project collaborations and professional enquiries.">
+    <meta name="author" content="Lakshaya R">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#ffffff">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <a href="#main-content">Skip to main content</a>
+
+    <header>
+        <h1>Let's Connect</h1>
+        <p>Every great opportunity starts with a conversation.</p>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <section aria-labelledby="contact-intro-heading">
+            <h2 id="contact-intro-heading">Have Something in Mind?</h2>
+
+            <p>
+                Whether you have a project idea, internship opportunity,
+                collaboration proposal or simply want to connect,
+                feel free to reach out.
+            </p>
+        </section>
+
+        <section aria-labelledby="contact-details-heading">
+            <h2 id="contact-details-heading">Contact Information</h2>
+
+            <address>
+                <p>
+                    Email:
+                    <a href="mailto:rlakshaya1002@gmail.com">
+                        rlakshaya1002@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    GitHub:
+                    <a href="https://github.com/lakshayaravi"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        github.com/lakshayaravi
+                    </a>
+                </p>
+            </address>
+        </section>
+
+        <section aria-labelledby="form-heading">
+            <h2 id="form-heading">Send Me a Message</h2>
+
+            <p>Fill in the details below to get in touch.</p>
+
+            <form action="#" method="post" aria-label="Contact form">
+
+                <div>
+                    <label for="name">Full Name *</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        autocomplete="name"
+                        placeholder="Enter your full name"
+                        required
+                        minlength="2"
+                    >
+                </div>
+
+                <div>
+                    <label for="email">Email Address *</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        autocomplete="email"
+                        placeholder="example@email.com"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="subject">Subject *</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Select a subject</option>
+                        <option value="internship">Internship Opportunity</option>
+                        <option value="collaboration">Project Collaboration</option>
+                        <option value="project">Project Enquiry</option>
+                        <option value="general">General Enquiry</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="message">Your Message *</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        placeholder="Write your message here..."
+                        minlength="10"
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit">Send Message</button>
+
+                <p>
+                    Fields marked with * are required.
+                </p>
+
+            </form>
+        </section>
+
+        <section aria-labelledby="contact-faq-heading">
+            <h2 id="contact-faq-heading">Frequently Asked Questions</h2>
+
+            <details>
+                <summary>Are you available for internships?</summary>
+                <p>
+                    I'm interested in opportunities that help me
+                    improve my development skills and gain practical
+                    industry experience.
+                </p>
+            </details>
+
+            <details>
+                <summary>Are you open to project collaborations?</summary>
+                <p>
+                    Yes! I enjoy learning with others and working
+                    on meaningful technology projects.
+                </p>
+            </details>
+
+            <details>
+                <summary>How can I reach you?</summary>
+                <p>
+                    You can contact me through the email address
+                    provided above.
+                </p>
+            </details>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Lakshaya R. All rights reserved.</p>
+
+        <nav aria-label="Social links">
+            <a href="https://github.com/lakshayaravi"
+               target="_blank"
+               rel="noopener noreferrer">
+                GitHub
+            </a>
+
+            <a href="mailto:rlakshaya1002@gmail.com">
+                Email
+            </a>
+        </nav>
+    </footer>
+
+</body>
+</html>
