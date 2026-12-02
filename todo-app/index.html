@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple and interactive task management application.">
+    <title>TaskFlow | To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="app-container">
+        <header class="app-header">
+            <p class="eyebrow">YOUR PERSONAL WORKSPACE</p>
+            <h1>TaskFlow<span>.</span></h1>
+            <p class="subtitle">Plan your day. Get things done.</p>
+        </header>
+
+        <section class="todo-card" aria-label="Task manager">
+
+            <form id="todo-form" class="todo-form">
+                <label for="task-input">Add a new task</label>
+                <div class="input-group">
+                    <input
+                        type="text"
+                        id="task-input"
+                        placeholder="What needs to be done?"
+                        maxlength="120"
+                        required
+                    >
+                    <button type="submit" id="add-button">Add Task</button>
+                </div>
+            </form>
+
+            <div class="task-summary">
+                <div>
+                    <h2>My Tasks</h2>
+                    <p id="task-count">0 tasks remaining</p>
+                </div>
+                <span class="task-icon">✓</span>
+            </div>
+
+            <nav class="filter-tabs" aria-label="Filter tasks">
+                <button class="filter-btn active" data-filter="all" type="button">All</button>
+                <button class="filter-btn" data-filter="active" type="button">Active</button>
+                <button class="filter-btn" data-filter="completed" type="button">Completed</button>
+            </nav>
+
+            <ul id="task-list" class="task-list" aria-live="polite">
+            </ul>
+
+            <div id="empty-state" class="empty-state">
+                <div class="empty-icon">✦</div>
+                <h3>No tasks yet</h3>
+                <p>Add your first task and make today productive.</p>
+            </div>
+
+            <footer class="todo-footer">
+                <span id="total-count">0 total tasks</span>
+                <button type="button" id="clear-completed">Clear completed</button>
+            </footer>
+
+        </section>
+
+        <p class="app-credit">Small steps. Big progress.</p>
+    </main>
+
+</body>
+</html>
